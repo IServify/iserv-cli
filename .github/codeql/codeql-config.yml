@@ -1,0 +1,5 @@
+name: "iserv-cli CodeQL config"
+queries:
+  - uses: security-extended
+paths-ignore:
+  - "**/*_test.go"
